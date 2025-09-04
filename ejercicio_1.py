@@ -1,4 +1,4 @@
-# main.py
+# ejercicio_1.py
 
 # Dados dos conjuntos, A y B, escribe un programa en Python que imprima los
 # elementos que se encuentran en A o en B, o en ambos
